@@ -13,5 +13,5 @@
 ## Arquivos
 - `Desafio_2.ipynb`: notebook com a análise completa
 - `cursinho_notas - cursinho_notas.csv`: base original, sem alterações
-- `dados/pedidos_delivery_tratado.csv`: base depois da limpeza
+- `base_limpa.csv`: base depois da limpeza
 - `requirements.txt`: bibliotecas necessárias para rodar o notebook
